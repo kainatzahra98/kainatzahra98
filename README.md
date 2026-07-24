@@ -1,16 +1,9 @@
 <div align="center">
 
-  <!-- Glowing Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,20,30&height=200&section=header&text=Kainat%20Bibi&fontSize=48&fontAlignY=38&animation=fadeIn&desc=Full-Stack%20%26%20AI%20Software%20Engineer&descAlignY=65&descScale=18" width="100%" alt="Header Banner" />
+  <h1>👋 Hi, I'm Kainat Bibi</h1>
 
-  <!-- Animated Typing SVG -->
-  <a href="https://kainat-portfolio-site.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=26&duration=2500&pause=800&color=3B82F6&center=true&vCenter=true&width=750&lines=🚀+Building+Intelligent+Web+%26+Mobile+Apps;💻+React.js+%7C+Node.js+%7C+Python+%7C+React+Native;🧠+AI+%26+Machine+Learning+Integration+Specialist;🌟+Explore+My+Live+Portfolio!" alt="Typing Banner" />
-  </a>
+  <h3>Full-Stack Software Engineer & AI Specialist</h3>
 
-  <br /><br />
-
-  <!-- Quick Badges -->
   <p align="center">
     <a href="https://kainat-portfolio-site.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
     &nbsp;
@@ -25,13 +18,13 @@
 
 ### 💫 About Me
 
-> **Full-Stack & AI Software Engineer**  
-> Computer Science graduate passionate about crafting robust web & mobile applications paired with intelligent AI models.
+Computer Science graduate from the University of Chakwal with over 3 years of experience building high-performance web applications, cross-platform mobile apps, and machine learning solutions.
 
-- 🌐 **Portfolio**: [kainat-portfolio-site.vercel.app](https://kainat-portfolio-site.vercel.app/)
-- 📧 **Email**: [zkainat209@gmail.com](mailto:zkainat209@gmail.com)
-- 💼 **LinkedIn**: [linkedin.com/in/kainat-bibi-ab9273341](https://linkedin.com/in/kainat-bibi-ab9273341)
-- 🚀 **Status**: Open to Remote Engineering Roles & Freelance Projects
+- 🛠️ **Frontend**: React.js, Next.js, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)
+- ⚙️ **Backend**: Node.js, Express, Python (Flask/Django), RESTful APIs, MySQL, SQLite, MongoDB
+- 📱 **Mobile Apps**: React Native, Flutter for iOS & Android
+- 🧠 **AI & Machine Learning**: Python, Scikit-learn, Pandas, NLP sentiment models
+- 🚀 **Availability**: Open to remote full-stack engineering roles & contract projects!
 
 ---
 
@@ -54,47 +47,32 @@
 
 ---
 
-### 🚀 Featured Live Applications
+### 🚀 Featured Live Projects
 
-| Application | Description | Tech Stack | Quick Links |
+| Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| 🌦️ **React Weather App** | Smart weather assistant with Open-Meteo, 5-day forecasts, auto-geolocation, and AI advice. | React, Vite, Geolocation API | [Live Demo](https://weather-app-task12.vercel.app/) \| [Repo](https://github.com/kainatzahra98/FentixTech_Tasks/tree/main/task12-weather-app) |
+| 🌦️ **React Weather App** | Smart weather assistant with Open-Meteo API, 5-day forecasts, and AI advice. | React, Vite, Geolocation API | [Live Demo](https://weather-app-task12.vercel.app/) \| [Repo](https://github.com/kainatzahra98/FentixTech_Tasks/tree/main/task12-weather-app) |
 | 🌉 **LingoBridge Translator** | Real-time multi-language translator with text-to-speech audio playback. | Python, Streamlit, Google Translate API | [GitHub Repo](https://github.com/kainatzahra98/CodeAlpha_Lingobridge_Translator) |
-| 🏛️ **ClubChain Platform** | Dual-portal club management system with Web Admin, Mobile App, & AI sentiment analysis. | React, React Native, Python AI | [GitHub Repo](https://github.com/kainatzahra98/Clubchain-project) |
-| 📊 **KhataFlow Ledger** | Business ledger & inventory system with cashier tracking and low-stock alerts. | Python, Tkinter, SQLite, React Native | [Portfolio](https://kainat-portfolio-site.vercel.app/) |
+| 🏛️ **ClubChain Platform** | Dual-portal club management system with Web Admin & Mobile App. | React, React Native, Python AI | [GitHub Repo](https://github.com/kainatzahra98/Clubchain-project) |
+| 📊 **KhataFlow Ledger** | Business ledger & inventory system with cashier transaction tracking. | Python, Tkinter, SQLite, React Native | [Live Portfolio](https://kainat-portfolio-site.vercel.app/) |
 
 ---
 
-### 📊 Real-Time GitHub Analytics
+### 📊 Engineering Highlights
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kainatzahra98&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=10" alt="GitHub Stats" />
-  &nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kainatzahra98&layout=compact&theme=tokyonight&border_radius=10&hide=html" alt="Top Languages" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=kainatzahra98&theme=tokyonight&border_radius=10" alt="Streak Stats" />
-</div>
-
----
-
-### 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kainatzahra98&theme=tokyo-night&radius=10" width="100%" alt="Contribution Activity Graph" />
-</div>
+```
++-------------------------------------------------------------+
+|  💻 Full-Stack Development | 3+ Years Commercial Experience |
+|  📱 Mobile Engineering     | iOS & Android Cross-Platform   |
+|  🧠 Artificial Intelligence | ML Sentiment Models & NLP      |
++-------------------------------------------------------------+
+```
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,10,20,30&height=90&section=footer" width="100%" alt="Footer Banner" />
-  
-  <p align="center">
-    <b>Designed & Developed by Kainat Bibi</b>
-    <br />
+  <p><b>Designed & Developed by Kainat Bibi</b></p>
+  <p>
     <a href="https://kainat-portfolio-site.vercel.app/">Live Portfolio</a> • 
     <a href="https://linkedin.com/in/kainat-bibi-ab9273341">LinkedIn</a> • 
     <a href="mailto:zkainat209@gmail.com">Email</a>
