@@ -1,8 +1,10 @@
 <div align="center">
 
-  <h1>👋 Hi, I'm Kainat Bibi</h1>
+  <h1>✨ Kainat Bibi</h1>
+  <p><strong>Full-Stack Software Engineer & AI Integration Specialist</strong></p>
+  <p><i>Building High-Performance Web Applications, Mobile Apps & Machine Learning Models</i></p>
 
-  <h3>Full-Stack Software Engineer & AI Specialist</h3>
+  <br />
 
   <p align="center">
     <a href="https://kainat-portfolio-site.vercel.app/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
@@ -16,19 +18,19 @@
 
 ---
 
-### 💫 About Me
+### 👩‍💻 Professional Overview
 
-Computer Science graduate from the University of Chakwal with over 3 years of experience building high-performance web applications, cross-platform mobile apps, and machine learning solutions.
+Computer Science graduate from the **University of Chakwal** with 3+ years of commercial experience engineering modern digital products.
 
-- 🛠️ **Frontend**: React.js, Next.js, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)
-- ⚙️ **Backend**: Node.js, Express, Python (Flask/Django), RESTful APIs, MySQL, SQLite, MongoDB
-- 📱 **Mobile Apps**: React Native, Flutter for iOS & Android
-- 🧠 **AI & Machine Learning**: Python, Scikit-learn, Pandas, NLP sentiment models
-- 🚀 **Availability**: Open to remote full-stack engineering roles & contract projects!
+- 🌐 **Frontend Development**: React.js, Next.js, HTML5, CSS3, Tailwind CSS, JavaScript (ES6+)
+- ⚙️ **Backend Engineering**: Node.js, Express, Python (Flask/Django), RESTful APIs, MySQL, SQLite, MongoDB
+- 📱 **Mobile App Development**: React Native, Flutter for iOS & Android
+- 🧠 **AI & Machine Learning**: Python (Scikit-learn, Pandas), NLP Sentiment Models, Recommendation Engines
+- 💼 **Available For**: Full-Time Remote Software Engineering Roles & Freelance Collaborations
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Core Technology Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
@@ -47,34 +49,26 @@ Computer Science graduate from the University of Chakwal with over 3 years of ex
 
 ---
 
-### 🚀 Featured Live Projects
+### 🚀 Featured Production Projects
 
-| Project | Description | Stack | Links |
+| Application | Technical Summary | Key Stack | Access |
 | :--- | :--- | :--- | :--- |
-| 🌦️ **React Weather App** | Smart weather assistant with Open-Meteo API, 5-day forecasts, and AI advice. | React, Vite, Geolocation API | [Live Demo](https://weather-app-task12.vercel.app/) \| [Repo](https://github.com/kainatzahra98/FentixTech_Tasks/tree/main/task12-weather-app) |
-| 🌉 **LingoBridge Translator** | Real-time multi-language translator with text-to-speech audio playback. | Python, Streamlit, Google Translate API | [GitHub Repo](https://github.com/kainatzahra98/CodeAlpha_Lingobridge_Translator) |
-| 🏛️ **ClubChain Platform** | Dual-portal club management system with Web Admin & Mobile App. | React, React Native, Python AI | [GitHub Repo](https://github.com/kainatzahra98/Clubchain-project) |
-| 📊 **KhataFlow Ledger** | Business ledger & inventory system with cashier transaction tracking. | Python, Tkinter, SQLite, React Native | [Live Portfolio](https://kainat-portfolio-site.vercel.app/) |
+| 🌦️ **React Weather App** | Smart weather assistant with Open-Meteo API, 5-day forecasts, and AI advice. | React, Vite, Geolocation API | [Live Demo](https://weather-app-task12.vercel.app/) \| [GitHub](https://github.com/kainatzahra98/FentixTech_Tasks/tree/main/task12-weather-app) |
+| 🌉 **LingoBridge Translator** | Real-time multi-language translator with text-to-speech audio playback. | Python, Streamlit, Google Translate API | [GitHub](https://github.com/kainatzahra98/CodeAlpha_Lingobridge_Translator) |
+| 🏛️ **ClubChain Platform** | Dual-portal club management system with Web Admin & Mobile App. | React, React Native, Python AI | [GitHub](https://github.com/kainatzahra98/Clubchain-project) |
+| 📊 **KhataFlow Ledger** | Business ledger & inventory system with cashier tracking. | Python, Tkinter, SQLite, React Native | [Live Portfolio](https://kainat-portfolio-site.vercel.app/) |
 
 ---
 
-### 📊 Engineering Highlights
+### 📬 Connect & Collaborate
 
-```
-+-------------------------------------------------------------+
-|  💻 Full-Stack Development | 3+ Years Commercial Experience |
-|  📱 Mobile Engineering     | iOS & Android Cross-Platform   |
-|  🧠 Artificial Intelligence | ML Sentiment Models & NLP      |
-+-------------------------------------------------------------+
-```
+- 🌐 **Live Portfolio Website**: [kainat-portfolio-site.vercel.app](https://kainat-portfolio-site.vercel.app/)
+- 📧 **Direct Email**: [zkainat209@gmail.com](mailto:zkainat209@gmail.com)
+- 💼 **LinkedIn Profile**: [linkedin.com/in/kainat-bibi-ab9273341](https://linkedin.com/in/kainat-bibi-ab9273341)
+- 💻 **GitHub Profile**: [github.com/kainatzahra98](https://github.com/kainatzahra98)
 
----
+<br />
 
 <div align="center">
-  <p><b>Designed & Developed by Kainat Bibi</b></p>
-  <p>
-    <a href="https://kainat-portfolio-site.vercel.app/">Live Portfolio</a> • 
-    <a href="https://linkedin.com/in/kainat-bibi-ab9273341">LinkedIn</a> • 
-    <a href="mailto:zkainat209@gmail.com">Email</a>
-  </p>
+  <sub>© Kainat Bibi — Full-Stack & AI Software Engineer</sub>
 </div>
